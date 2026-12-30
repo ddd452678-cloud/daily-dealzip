@@ -1,5 +1,18 @@
 [
   {
+    "id": "02",
+    "category": "해외 여행",
+    "title": "트립닷컴 Go 재팬 · USJ 1+1",
+    "summary": "매주 수요일 오전 11시 USJ 티켓 1+1 · 일본 호텔 깜짝딜(12.30·1.6) · 최대 70% 쿠폰팩 · 렌터카 ~50%",
+    "deadline": "12.30 · 1.6 · 1.13 · 1.20 오전 11시 (재고 소진 시 종료)",
+    "url": "https://kr.trip.com/sale/w/37676/gojapan.html?utm_source=daily_dealzip&utm_medium=linkpage&utm_campaign=02",
+    "official_url": "https://kr.trip.com/sale/w/37676/gojapan.html",
+    "cta": "Go 재팬 공식 특가 페이지 열기",
+    "image": "assets/02-slide-1.jpg",
+    "date": "2026-12-30",
+    "coupang": false
+  },
+  {
     "id": "01",
     "category": "국내 숙소",
     "title": "롯데리조트 럭키 뉴 이어",
