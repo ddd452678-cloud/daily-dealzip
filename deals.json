@@ -1,5 +1,19 @@
 [
   {
+    "id": "05",
+    "category": "해외 여행",
+    "title": "클룩 1월 신년 · 일본 호텔 최대 15만 원 쿠폰",
+    "summary": "일본 호텔 최대 15만 원(60만↑ 4만 · 100만↑ 7만 · 200만↑ 15만) · 전세계 최대 3만 원 · 카드사 USD 추가 할인",
+    "deadline": "~2027.01.31 (결제 선착순 마감)",
+    "url": "https://klook.tpo.lu/iio3hsl3",
+    "official_url": "https://www.klook.com/ko/coupons/",
+    "cta": "클룩 1월 쿠폰 바로 받기",
+    "image": "assets/05-slide-1.jpg",
+    "date": "2027-01-02",
+    "coupang": false,
+    "affiliate": "travelpayouts"
+  },
+  {
     "id": "04",
     "category": "꿀팁",
     "title": "2027년 새해부터 내 지갑 달라지는 핵심 4가지",
